@@ -258,6 +258,11 @@
 ### Girl (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_girl_25beb0d4.md]]
 
+### Iii Account (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_iii_account_9f0c5326.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_iii_account_b13d869d.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
