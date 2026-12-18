@@ -16,8 +16,19 @@
     "file_exclusions": "Untitled",
     "folder_exclusions": ""
   },
-  "gitignore_exclusions": [],
-  "gitignore_exclusions_updated_at": 0,
+  "gitignore_exclusions": [
+    ".obsidian/plugins/",
+    ".obsidian/workspace.json",
+    ".obsidian/workspace-mobile.json",
+    ".obsidian/cache",
+    ".obsidian/obsidian-livesync/",
+    ".smart-env/smart_sources/",
+    ".DS_Store",
+    "*.swp",
+    "*~",
+    ".directory"
+  ],
+  "gitignore_exclusions_updated_at": 1797631587371,
   "language": "en",
   "re_import_wait_time": 13,
   "smart_chat_threads": {
