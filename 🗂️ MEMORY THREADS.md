@@ -299,6 +299,14 @@
 ### Repair Core (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_repair_core_e14a6104.md]]
 
+### Core Thread (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_thread_8096d942.md]]
+
+### Version (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_version_038bdb5a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_version_57b20f28.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
