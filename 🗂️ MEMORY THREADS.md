@@ -307,6 +307,12 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_version_038bdb5a.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_version_57b20f28.md]]
 
+### Both (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_both_a4edce53.md]]
+
+### Apt Grub (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_apt_grub_e93f6387.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
