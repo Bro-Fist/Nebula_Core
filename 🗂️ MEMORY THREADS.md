@@ -274,6 +274,9 @@
 ### Youtube (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_youtube_9ba395be.md]]
 
+### Legitimate (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_legitimate_db4f358d.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
