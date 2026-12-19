@@ -280,6 +280,12 @@
 ### Legitimate (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_legitimate_db4f358d.md]]
 
+### Game (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_game_9d41977e.md]]
+
+### North Who (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_north_who_8662bb2f.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
