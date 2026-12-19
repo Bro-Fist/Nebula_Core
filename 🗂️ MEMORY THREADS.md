@@ -313,6 +313,11 @@
 ### Apt Grub (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_apt_grub_e93f6387.md]]
 
+### Upgrade Freeaiapi (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_upgrade_freeaiapi_03c39887.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_upgrade_freeaiapi_c97df79b.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
