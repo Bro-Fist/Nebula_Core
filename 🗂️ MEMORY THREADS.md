@@ -271,6 +271,9 @@
 ### Games (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_games_c113a116.md]]
 
+### Youtube (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_youtube_9ba395be.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
