@@ -216,6 +216,7 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_a75144f4.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_6216466a.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_6ed81923.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_love_bcb50136.md]]
 
 ### Core (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_core_a41ca210.md]]
@@ -285,6 +286,12 @@
 
 ### North Who (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_north_who_8662bb2f.md]]
+
+### Alphabet (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_alphabet_87c80859.md]]
+
+### Grub (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_grub_dbe70a25.md]]
 
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
