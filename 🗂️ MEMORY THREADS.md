@@ -219,6 +219,7 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_bcb50136.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_c8a1d839.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_love_a046f4ba.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_love_823e128c.md]]
 
 ### Core (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_core_a41ca210.md]]
@@ -294,6 +295,9 @@
 
 ### Grub (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_grub_dbe70a25.md]]
+
+### Repair Core (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_repair_core_e14a6104.md]]
 
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
