@@ -272,7 +272,9 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_games_c113a116.md]]
 
 ### Youtube (Active)
+
 - [[Nebula_Memory_Chunks_Lakehouse/NC_youtube_9ba395be.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_youtube_eb650857.md]]
 
 ### Legitimate (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_legitimate_db4f358d.md]]
