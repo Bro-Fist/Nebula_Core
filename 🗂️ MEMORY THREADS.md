@@ -105,6 +105,7 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_general_942d83c7.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_general_b7bc5a8b.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_general_b0322aba.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_general_54693dde.md]]
 
 ### Pictures (Active)
 
@@ -263,6 +264,9 @@
 
 - [[Nebula_Memory_Chunks_Lakehouse/NC_iii_account_9f0c5326.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_iii_account_b13d869d.md]]
+
+### Voice (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_voice_619b1499.md]]
 
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
