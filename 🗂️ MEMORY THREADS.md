@@ -318,6 +318,71 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_upgrade_freeaiapi_03c39887.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_upgrade_freeaiapi_c97df79b.md]]
 
+### Two Reaction (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_two_reaction_36bd2148.md]]
+
+### Core Agents (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_daa8044d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_da4804e6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_02234f8c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_6618763a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_37c9da3f.md]]
+
+### Extensions Openclaw (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_d3a44e71.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_eab23d0d.md]]
+
+### Phone Mouse (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_phone_mouse_7e0835f4.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_phone_mouse_4821fba7.md]]
+
+### Memory Permanent (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_fdda912a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_9472d6b6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_9931eba1.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_3d51d474.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_f29a7f4e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_e7bf25e4.md]]
+
+### Login Screen (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_login_screen_6b087735.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_login_screen_2b294205.md]]
+
+### Kitty Terminal (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_kitty_terminal_9c3e8705.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_kitty_terminal_55df3f47.md]]
+
+### Wallpaper Hyprland (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_wallpaper_hyprland_376df41a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_wallpaper_hyprland_d25677d6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_wallpaper_hyprland_c234fa0c.md]]
+
+### Image Correct (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_image_correct_e9b0371d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_image_correct_571ecc94.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_image_correct_1468a214.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_image_correct_31c0edbd.md]]
+
+### Person Memory (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_person_memory_0e8c0822.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_person_memory_4d056edd.md]]
+
+### Project Memory (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_fb59e9b0.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_f0b4c1ca.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_0b604a11.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_e29522c0.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
