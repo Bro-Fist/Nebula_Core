@@ -329,11 +329,18 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_02234f8c.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_6618763a.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_37c9da3f.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_85185e56.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_c0bcb3fd.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_94c0ae4e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_3e62add3.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_core_agents_b894fc56.md]]
 
 ### Extensions Openclaw (Active)
 
 - [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_d3a44e71.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_eab23d0d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_b9a8a891.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_extensions_openclaw_951796bf.md]]
 
 ### Phone Mouse (Active)
 
@@ -348,6 +355,13 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_3d51d474.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_f29a7f4e.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_e7bf25e4.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_abaec8b3.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_36eb2a5d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_cab0371b.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_2304ac49.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_5348b0cc.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_313f515b.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_memory_permanent_9515682e.md]]
 
 ### Login Screen (Active)
 
@@ -383,6 +397,25 @@
 - [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_f0b4c1ca.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_0b604a11.md]]
 - [[Nebula_Memory_Chunks_Lakehouse/NC_project_memory_e29522c0.md]]
+
+### Voice Audio (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_voice_audio_047aa851.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_voice_audio_44b3a9f2.md]]
+
+### Login Session (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_login_session_cc51a350.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_login_session_576cc699.md]]
+
+### Terminal Kitty (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_kitty_a9247036.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_kitty_7570cbc0.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_kitty_73a7f102.md]]
+
+### Terminal Config (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_config_cef16363.md]]
 
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
