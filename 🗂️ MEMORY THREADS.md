@@ -417,6 +417,162 @@
 ### Terminal Config (Active)
 - [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_config_cef16363.md]]
 
+### Masked Dots (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_masked_dots_53b3103b.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_masked_dots_67579fff.md]]
+
+### Wallpaper Keybind (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_wallpaper_keybind_32af8472.md]]
+
+### Line Nano (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_line_nano_6ecd1440.md]]
+
+### Setup Files (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_setup_files_acb505a5.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_setup_files_85a84363.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_setup_files_513e1135.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_setup_files_37afbe90.md]]
+
+### Hyprland Config (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_hyprland_config_c90a25d6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_hyprland_config_0d434e1c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_hyprland_config_1c234522.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_hyprland_config_3eea527e.md]]
+
+### Usb Boot (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_usb_boot_aa5819ca.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_usb_boot_54688e1f.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_usb_boot_5d9b6ae6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_usb_boot_6ae757ec.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_usb_boot_d5b5e66f.md]]
+
+### Boot Mnt (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_boot_mnt_f5e2438a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_boot_mnt_c51c6999.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_boot_mnt_4b5b199b.md]]
+
+### Terminal People (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_people_b4589316.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_people_ad9a7e29.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_terminal_people_e504c18d.md]]
+
+### Test Memory (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_aacf4877.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_94d30ac0.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_5d79f37e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_4b41b0b3.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_de1926d8.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_706ead53.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_c527133d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_19367048.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_7b9f809c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_test_memory_2717c66a.md]]
+
+### Run Sudo (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_run_sudo_0793deda.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_run_sudo_7421bd9e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_run_sudo_68c11916.md]]
+
+### Config Bash (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_bash_4bd7014e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_bash_ea28086e.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_bash_eddfe70a.md]]
+
+### Config Dots (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_dots_16367953.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_dots_966cb60c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_dots_4ebe70d6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_dots_c955bb25.md]]
+
+### Window Active (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_window_active_66dc2204.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_window_active_c1ef561b.md]]
+
+### Fix Drive (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_fb1d894c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_2ff71c89.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_efdef959.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_21ecd940.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_091118de.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_fix_drive_941bace9.md]]
+
+### Enabled Disabled (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_9c9d63a5.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_cced8fea.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_db72ba25.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_58e8691d.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_6b80cc0f.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_enabled_disabled_1b75bea4.md]]
+
+### Gparted Fix (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_gparted_fix_491b3d65.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_gparted_fix_31d8b2e8.md]]
+
+### Efi Partition (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_efi_partition_75b16a76.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_efi_partition_006ab3a2.md]]
+
+### Reboot Boot (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_reboot_boot_a69909a6.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_reboot_boot_de9ef596.md]]
+
+### Pin Card (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_pin_card_b43ab002.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_pin_card_554fc4c9.md]]
+
+### Reboot Chroot (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_reboot_chroot_d08f6eac.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_reboot_chroot_36131f1c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_reboot_chroot_6ded6954.md]]
+
+### Config Warning (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_warning_5005553a.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_config_warning_98a9a050.md]]
+
+### Packages Error (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_packages_error_158b5948.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_packages_error_3334a025.md]]
+
+### Kde Enter (Active)
+- [[Nebula_Memory_Chunks_Lakehouse/NC_kde_enter_1b4bf54e.md]]
+
+### Conf Lua (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_conf_lua_ab7fabd0.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_conf_lua_5ecb9b4c.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_conf_lua_7775982b.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_conf_lua_ed2be441.md]]
+
+### Llama Cpp (Active)
+
+- [[Nebula_Memory_Chunks_Lakehouse/NC_llama_cpp_0afba9da.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_llama_cpp_8488dff5.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_llama_cpp_d67871f2.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_llama_cpp_8a92e032.md]]
+- [[Nebula_Memory_Chunks_Lakehouse/NC_llama_cpp_c3fae915.md]]
+
 ---
 ## Nebula_Reflection_Chunks_Lakehouse (Reflected Memory)
 
