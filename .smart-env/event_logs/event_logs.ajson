@@ -45,3 +45,4 @@
 "event_logs:sources:import_completed": {"key":"sources:import_completed","ct":13,"first_at":1792244264035,"last_at":1798231502979,"class_name":"EventLog","event_sources":{"process_source_import_queue":13}},
 "event_logs:connections:opened": {"key":"connections:opened","ct":242,"first_at":1792245593333,"last_at":1798231503354,"class_name":"EventLog"},
 "event_logs:connections:get_results": {"key":"connections:get_results","ct":224,"first_at":1792245709639,"last_at":1798231503353,"class_name":"EventLog"},
+"event_logs:sources:opened": {"key":"sources:opened","ct":172,"first_at":1792245709229,"last_at":1798263896558,"class_name":"EventLog","event_sources":{"active-leaf-change":172}},
